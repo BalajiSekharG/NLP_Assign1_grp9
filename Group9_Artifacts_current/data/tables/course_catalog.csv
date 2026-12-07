@@ -1,0 +1,21 @@
+course_code,title,programme,semester,credits,prerequisite_code,course_type
+AIML-ZC416,Mathematical Foundations for Machine Learning,MT-AIML,1,4,NONE,core
+AIML-ZC418,Introduction to Statistical Methods,MT-AIML,1,4,NONE,core
+AIML-ZG512,Machine Learning,MT-AIML,1,4,NONE,core
+AIML-ZG525,Python Programming for AI,MT-AIML,1,4,NONE,core
+AIML-ZG513,Deep Neural Networks,MT-AIML,2,4,AIML-ZG512,core
+AIML-ZG530,Natural Language Processing,MT-AIML,2,4,AIML-ZG512,core
+AIML-ZG517,Computer Vision,MT-AIML,2,4,AIML-ZG512,elective
+AIML-ZG519,Data Engineering for AI,MT-AIML,2,4,NONE,core
+AIML-ZG565,NLP Applications,MT-AIML,3,4,AIML-ZG530,core
+AIML-ZG566,Conversational AI,MT-AIML,3,4,AIML-ZG530,elective
+AIML-ZG570,Reinforcement Learning,MT-AIML,3,4,AIML-ZG512,elective
+AIML-ZG580,MLOps,MT-AIML,3,4,AIML-ZG519,core
+AIML-ZG628T,Dissertation,MT-AIML,4,16,48 coursework credits,dissertation
+SS-ZG514,Object Oriented Analysis and Design,MT-SS,1,4,NONE,core
+SS-ZG526,Distributed Computing,MT-SS,2,4,SS-ZG514,core
+SS-ZG583,Scalable Services,MT-SS,3,4,SS-ZG526,core
+SS-ZG628T,Dissertation,MT-SS,4,16,48 coursework credits,dissertation
+DS-ZG523,Introduction to Data Science,MT-DS,1,4,NONE,core
+DS-ZG536,Big Data Systems,MT-DS,2,4,DS-ZG523,core
+DS-ZG628T,Dissertation,MT-DS,4,16,48 coursework credits,dissertation

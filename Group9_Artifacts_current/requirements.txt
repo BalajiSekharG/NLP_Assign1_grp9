@@ -1,0 +1,15 @@
+# Python 3.10+ ; CPU-only is sufficient (no API keys required)
+torch==2.14.1
+transformers==4.49.0
+sentence-transformers==5.7.0
+faiss-cpu==1.16.1
+rank-bm25==0.2.2
+accelerate
+jinja2>=3.1
+numpy
+pandas
+pyyaml
+matplotlib
+jupyter
+nbconvert
+jupytext

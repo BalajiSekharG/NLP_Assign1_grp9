@@ -1,0 +1,6 @@
+fee_item,amount_inr,unit,effective_from,source_doc
+makeup examination fee,2000,per course,2024-06-01,D05
+re-evaluation fee,1000,per course,2024-06-01,D05
+official transcript fee,500,per copy,2024-06-01,D05
+late payment fine,1000,per week of delay (max 4 weeks),2024-06-01,D05
+withdrawal processing charge,5000,per withdrawal (within 7 days),2024-06-01,D05
