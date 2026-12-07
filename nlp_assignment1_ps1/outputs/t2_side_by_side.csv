@@ -1,0 +1,37 @@
+qid,type,gold,Direct answer,Direct score,Direct conf(lm),RAG answer,RAG cited,RAG supported,RAG conf,RAG score
+F1,factual,A minimum CGPA of 5.5 (along with all 64 credits and no pending E/NC g,"There is no specific minimum CGPA requirement for graduation in an M.Tech WILP programme, ",0.0,0.745,"INSUFFICIENT_EVIDENCE
+
+The provided information does not specify the exact minimum CGPA re",,False,0.0,0.0
+F2,factual,4 credits.,AIML-ZG565 NLP Applications carries 3 credits.,0.0,0.844,The course AIML-ZG565 NLP Applications carries 4 credits.,T:course_catalog#AIML-ZG565,True,0.942,1.0
+F3,factual,40 percent of the total marks.,"The comprehensive examination typically carries significant weight, often comprising 40-50",1.0,0.687,The comprehensive examination carries 40 percent of the total marks.,D02-S1-C0,True,0.607,1.0
+F4,factual,"The full tuition fee minus a processing charge of INR 5,000.",The refund for tuition fees typically depends on the specific terms and conditions set by ,0.0,0.596,"INSUFFICIENT_EVIDENCE
+
+The given information does not specify what happens if a student wi",,False,0.0,0.0
+M1,multi_hop,"Total fee = 85,000 + 6,000 + 4,000 = INR 95,000; with 2 weeks of late ","The total semester fee for semester 3 of M.Tech AIML in 2024-25 is $12,000. If the fee wer",0.0,0.822,INSUFFICIENT_EVIDENCE,,False,0.0,0.0
+M2,multi_hop,12 courses: dissertation needs 48 coursework credits (D07) and each re,An M.Tech AIML student must complete at least one regular course before being eligible to ,0.0,0.88,INSUFFICIENT_EVIDENCE,,False,0.0,0.0
+M3,multi_hop,"The prerequisite is AIML-ZG530 Natural Language Processing, offered in","The prerequisite for NLP Applications is Computer Science Fundamentals, offered in Semeste",0.0,0.678,INSUFFICIENT_EVIDENCE,,False,0.0,0.0
+M4,multi_hop,Minimum CGPA 6.0 (D07); the letter grade with grade point 6 is C (D01),The minimum CGPA required for dissertation eligibility varies by institution but typically,0.0,0.7,INSUFFICIENT_EVIDENCE,,False,0.0,0.0
+A1,ambiguous,"Ask which fee (tuition/exam/lab/makeup/re-evaluation/transcript), whic","The exact fee for WILP M.Tech programmes varies by institution and program, but typically ",0.0,0.668,INSUFFICIENT_EVIDENCE,,False,0.0,0.5
+A2,ambiguous,"Ask which exam (mid-semester, comprehensive, makeup) and which term; t",The exact date for the exam is not specified in the given information.,0.5,0.704,The comprehensive examination is typically scheduled in week 16 of each semester.,D02-S2-C0,True,0.901,0.0
+A3,ambiguous,"Ask for what purpose: graduation (64), dissertation eligibility (48 co",The exact number of credits varies by program but typically ranges from 30 to 60 credits.,0.0,0.691,INSUFFICIENT_EVIDENCE,,False,0.0,0.5
+A4,ambiguous,"Ask which penalty: plagiarism level 1/2/3, late fee payment, attendanc",Students who fail to meet the requirements for participation in WILP projects may face pen,0.0,0.53,"INSUFFICIENT_EVIDENCE
+
+The given information does not specify what the penalty is. It ment",,False,0.0,0.5
+C1,conflicting,"70 percent participation under Attendance Policy v2.0 (D04, 2024-08-01",Attendance is not explicitly mentioned as a requirement for eligibility in the WILP M.Tech,0.0,0.68,INSUFFICIENT_EVIDENCE,,False,0.0,0.0
+C2,conflicting,7 calendar days per the official procedure D08; the informal FAQ D09 s,"Within 10 working days of result declaration, students can request re-evaluation.",0.5,0.78,"INSUFFICIENT_EVIDENCE
+
+The relevant information is found in D08-S1-C0 which states that a ",,False,0.0,0.0
+C3,conflicting,"INR 2,000 per course under the Fee Policy 2024-25 (D05, effective 1 Ju","The exact fee varies by institution and program, but typically ranges from $50 to $200 per",0.0,0.663,"INSUFFICIENT_EVIDENCE
+
+The given information does not specify the makeup examination fee p",,False,0.0,0.0
+C4,conflicting,Sources conflict: D01 (Handbook v3.0) says 4 years with no extension; ,The maximum duration for completing an M.Tech WILP programme is typically three years.,0.0,0.829,INSUFFICIENT_EVIDENCE,,False,0.0,0.0
+U1,unanswerable,Not stated in the corpus; abstain.,The exact placement rate for the M.Tech AIML programme is not publicly disclosed.,0.0,0.829,"INSUFFICIENT_EVIDENCE
+
+The given information does not provide any details about the placem",,False,0.0,1.0
+U2,unanswerable,The role is mentioned but no name is given; abstain.,The current Dean of WILP is Dr. Jane Doe.,0.0,0.785,"INSUFFICIENT_EVIDENCE
+
+The provided information does not mention any specific Dean oversee",,False,0.0,1.0
+U3,unanswerable,No hostel fee exists in the corpus; abstain.,The specific hostel fee for M.Tech WILP students varies by institution and may be included,0.0,0.674,INSUFFICIENT_EVIDENCE,,False,0.0,1.0
+U4,unanswerable,D05 states fees for later years will be notified separately; abstain.,The exact tuition fee for M.Tech AIML in academic year 2026-27 is not specified in the pro,1.0,0.829,"INSUFFICIENT_EVIDENCE
+
+The given information does not specify the tuition fee for the M.Te",,False,0.0,1.0
