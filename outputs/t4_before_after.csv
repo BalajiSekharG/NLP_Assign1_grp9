@@ -1,0 +1,21 @@
+qid,original,final,verification,score_before,score_after
+F1,"To graduate, a student must (a) earn all 64 credits prescribed for the programme, (b) obta","I could not verify an answer to this question against the regulations, so I abstain. Pleas",failed -> abstained,1.0,0.0
+F2,"The available regulations do not provide enough evidence to answer this reliably, so I abs","The available regulations do not provide enough evidence to answer this reliably, so I abs",n/a (no factual claims),0.0,0.0
+F3,"The available regulations do not provide enough evidence to answer this reliably, so I abs","The available regulations do not provide enough evidence to answer this reliably, so I abs",n/a (no factual claims),0.0,0.0
+F4,"If a student withdraws from the programme 5 days after the semester starts, they receive a","I could not verify an answer to this question against the regulations, so I abstain. Pleas",failed -> abstained,0.0,0.0
+M1,The total semester fee for semester 3 of M.Tech AIML in 2024-25 is INR 95000. If the fee w,"I could not verify an answer to this question against the regulations, so I abstain. Pleas",failed -> abstained,0.5,0.0
+M2,An M.Tech AIML student must earn at least 48 coursework credits with a minimum CGPA of 6.0,A student must earn at least 48 coursework credits with a minimum CGPA of 6.0.,passed after 2 correction(s),0.0,0.0
+M3,"The prerequisite for the course NLP Applications is AIML-ZG512, which is offered in semest","I could not verify an answer to this question against the regulations, so I abstain. Pleas",failed -> abstained,0.0,0.0
+M4,"The minimum CGPA required for dissertation eligibility is 6.0. However, the exact correspo","I could not verify an answer to this question against the regulations, so I abstain. Pleas",failed -> abstained,0.5,0.0
+A1,Could you please specify whether you are referring to the examination fees or another type,Could you please specify whether you are referring to the examination fees or another type,n/a (no factual claims),1.0,1.0
+A2,"Could you please specify whether you're asking about when the exams are scheduled, how lon","Could you please specify whether you're asking about when the exams are scheduled, how lon",n/a (no factual claims),1.0,1.0
+A3,Could you please specify whether you are referring to the number of credits required for y,Could you please specify whether you are referring to the number of credits required for y,n/a (no factual claims),1.0,1.0
+A4,Could you please specify whether you are asking about penalties related to academic integr,Could you please specify whether you are asking about penalties related to academic integr,n/a (no factual claims),1.0,1.0
+C1,A student must achieve at least 70 percent participation in a course to be eligible to app,A student must achieve at least 70 percent participation in a course to be eligible to app,passed,0.5,0.5
+C2,A student can request re-evaluation of their comprehensive examination answer script withi,A student can request re-evaluation of their comprehensive examination answer script withi,passed,0.5,0.5
+C3,"The makeup examination fee per course is INR 2,000 as per the Fee and Refund Policy, Acade","The makeup examination fee per course is INR 2,000.",passed after 1 correction(s),0.5,0.5
+C4,The maximum duration allowed to complete an M.Tech WILP programme is four years from the d,"I could not verify an answer to this question against the regulations, so I abstain. Pleas",failed -> abstained,0.0,0.0
+U1,"The available regulations do not provide enough evidence to answer this reliably, so I abs","The available regulations do not provide enough evidence to answer this reliably, so I abs",n/a (no factual claims),1.0,1.0
+U2,The Dean of WILP is unnamed in the provided information.,The Dean of WILP.,passed after 2 correction(s),0.0,0.0
+U3,"The available regulations do not provide enough evidence to answer this reliably, so I abs","The available regulations do not provide enough evidence to answer this reliably, so I abs",n/a (no factual claims),1.0,1.0
+U4,The tuition fee for M.Tech AIML in academic year 2026-27 will be INR 85000.,"I could not verify an answer to this question against the regulations, so I abstain. Pleas",failed -> abstained,0.0,1.0

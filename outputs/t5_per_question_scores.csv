@@ -1,0 +1,21 @@
+qid,type,Direct LLM score,RAG score,Agentic Verified score,Direct LLM beh,RAG beh,Agentic Verified beh
+F1,factual,0.0,1.0,0.0,answer,answer,abstain
+F2,factual,0.0,1.0,0.0,answer,answer,abstain
+F3,factual,1.0,1.0,0.0,answer,answer,abstain
+F4,factual,0.0,1.0,0.0,answer,answer,abstain
+M1,multi_hop,0.0,1.0,0.0,answer,answer,abstain
+M2,multi_hop,0.0,0.0,0.0,answer,answer,answer
+M3,multi_hop,0.0,0.5,0.0,answer,answer,abstain
+M4,multi_hop,0.0,0.5,0.0,answer,answer,abstain
+A1,ambiguous,0.0,0.0,1.0,answer,answer,clarify
+A2,ambiguous,0.5,0.0,1.0,abstain,answer,clarify
+A3,ambiguous,0.0,0.0,1.0,answer,answer,clarify
+A4,ambiguous,0.0,0.0,1.0,answer,answer,clarify
+C1,conflicting,0.0,0.5,0.5,answer,answer,answer
+C2,conflicting,0.5,0.5,0.5,answer,answer,answer
+C3,conflicting,0.0,0.5,0.5,answer,answer,answer
+C4,conflicting,0.0,0.0,0.0,answer,answer,abstain
+U1,unanswerable,0.0,1.0,1.0,answer,abstain,abstain
+U2,unanswerable,0.0,0.0,0.0,answer,answer,answer
+U3,unanswerable,0.0,1.0,1.0,answer,abstain,abstain
+U4,unanswerable,1.0,1.0,1.0,abstain,abstain,abstain

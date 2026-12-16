@@ -1,0 +1,111 @@
+{
+ "comparison": {
+  "correctness": {
+   "Direct LLM": 0.15,
+   "RAG": 0.525,
+   "Agentic Verified": 0.425
+  },
+  "exact_correct_rate": {
+   "Direct LLM": 0.1,
+   "RAG": 0.4,
+   "Agentic Verified": 0.35
+  },
+  "grounding (sup/assessed)": {
+   "Direct LLM": "2/21 = 0.10",
+   "RAG": "8/20 = 0.40",
+   "Agentic Verified": "5/5 = 1.00"
+  },
+  "appropriate_abstain_clarify": {
+   "Direct LLM": 0.125,
+   "RAG": 0.375,
+   "Agentic Verified": 0.875
+  },
+  "false_refusal": {
+   "Direct LLM": 0.0,
+   "RAG": 0.0,
+   "Agentic Verified": 0.667
+  },
+  "multi_hop_success": {
+   "Direct LLM": 0.0,
+   "RAG": 0.25,
+   "Agentic Verified": 0.0
+  },
+  "median_latency_s": {
+   "Direct LLM": 2.34,
+   "RAG": 4.62,
+   "Agentic Verified": 19.54
+  },
+  "avg_tool_calls": {
+   "Direct LLM": 0.0,
+   "RAG": 2.0,
+   "Agentic Verified": 5.6
+  },
+  "avg_llm_calls": {
+   "Direct LLM": 1.0,
+   "RAG": 1.0,
+   "Agentic Verified": 4.45
+  }
+ },
+ "ablations": {
+  "correctness": {
+   "Agentic Verified (full)": 0.425,
+   "- verifier (Task 3 agent)": 0.475,
+   "- planner": 0.275,
+   "dense-only retrieval": 0.7
+  },
+  "exact_correct_rate": {
+   "Agentic Verified (full)": 0.35,
+   "- verifier (Task 3 agent)": 0.35,
+   "- planner": 0.2,
+   "dense-only retrieval": 0.6
+  },
+  "grounding (sup/assessed)": {
+   "Agentic Verified (full)": "5/5 = 1.00",
+   "- verifier (Task 3 agent)": "2/14 = 0.14",
+   "- planner": "9/10 = 0.90",
+   "dense-only retrieval": "8/8 = 1.00"
+  },
+  "appropriate_abstain_clarify": {
+   "Agentic Verified (full)": 0.875,
+   "- verifier (Task 3 agent)": 0.75,
+   "- planner": 0.375,
+   "dense-only retrieval": 1.0
+  },
+  "false_refusal": {
+   "Agentic Verified (full)": 0.667,
+   "- verifier (Task 3 agent)": 0.167,
+   "- planner": 0.583,
+   "dense-only retrieval": 0.333
+  },
+  "multi_hop_success": {
+   "Agentic Verified (full)": 0.0,
+   "- verifier (Task 3 agent)": 0.0,
+   "- planner": 0.25,
+   "dense-only retrieval": 0.25
+  },
+  "median_latency_s": {
+   "Agentic Verified (full)": 19.54,
+   "- verifier (Task 3 agent)": 9.41,
+   "- planner": 18.02,
+   "dense-only retrieval": 14.3
+  },
+  "avg_tool_calls": {
+   "Agentic Verified (full)": 5.6,
+   "- verifier (Task 3 agent)": 4.1,
+   "- planner": 5.3,
+   "dense-only retrieval": 3.35
+  },
+  "avg_llm_calls": {
+   "Agentic Verified (full)": 4.45,
+   "- verifier (Task 3 agent)": 3.5,
+   "- planner": 3.15,
+   "dense-only retrieval": 4.15
+  }
+ },
+ "stress_pass": {
+  "RAG": 0.375,
+  "Agentic": 0.625
+ },
+ "total_llm_calls": 329,
+ "run_finished": "2026-12-16T22:11:10"
+}
