@@ -1,0 +1,82 @@
+Assignment 1 - SPK-PS1
+Completion requirements
+Opened: Saturday, 5 December 2026, 12:00 AM
+Due: Sunday, 20 December 2026, 11:59 PM
+PROBLEM STATEMENT
+
+FINAL SUBMISSION CHECKLIST – ASSIGNMENT 1
+
+All students must submit ONE ZIP file containing the complete assignment and all supporting evidence and execution proofs.
+
+1. Complete Python Notebook (.ipynb): Fully executed code covering all five tasks, including outputs, explanations, justifications, observations, and inferences.
+
+2. PDF Report: Exported PDF version of the complete executed notebook, including all results and conclusions.
+
+3. Dataset and Supporting Files: All datasets, reference documents, sample inputs, preprocessing outputs, and necessary configuration files.
+
+4. Implementation Evidence: Full-screen screenshots clearly proving successful execution of every task in the designated Remote Lab environment.
+
+5. Agentic AI Execution Proof: Agent decisions, tool calls, execution traces, verification results, self-correction outputs, and error-handling evidence, wherever applicable.
+
+6. Evaluation Evidence: Test cases, expected versus actual outputs, performance metrics, comparative analysis, evaluation tables, and failure-case analysis.
+
+7. Explanations and Justifications: Clear justification of the selected models, algorithms, prompts, retrieval techniques, agentic workflows, and architectural decisions.
+
+8. Final Analysis: Task-wise inferences, limitations, possible improvements, final conclusions, and references.
+
+9. Reproducibility: Required dependencies, execution instructions, and supporting configuration files. Do not include passwords, API keys, or confidential credentials.
+
+10. Team Member Contribution Table: A detailed contribution table must be included in the ZIP file, clearly indicating each team member’s name, registration number, assigned tasks, specific contributions, and percentage of contribution.
+
+S. No.
+
+Team Member Name
+
+Registration Number
+
+Assigned Tasks
+
+Specific Contributions
+
+Contribution (%)
+
+1
+
+ 	 	 	 	 
+2
+
+ 	 	 	 	 
+3
+
+ 	 	 	 	 
+4
+
+ 	 	 	 	 
+Total
+
+ 	 	 	 	
+100%
+
+Note: The contribution percentage must total 100%. Each member's contribution should be clearly defined and supported by relevant implementation evidence.
+
+MANDATORY SUBMISSION INSTRUCTIONS
+
+1. All deliverables and supporting evidence must be organized into appropriate folders and compressed into a SINGLE ZIP file. Individual files or multiple attachments will not be accepted.
+
+2. ZIP File Naming Convention:
+
+GroupName_RegisterNumber_Firstname_NLP_Assignment1_PS1 .zip
+
+3. All implementation screenshots must clearly establish that the code was executed in the designated Remote Lab environment.
+
+4. Every task must include its aim, implementation, output, explanation, justification, inference, limitations, and possible improvements. Code execution alone is insufficient.
+
+5. Missing files, incomplete implementations, insufficient evidence, unsupported claims, or failure to follow the prescribed format will result in mark deductions.
+
+6. Blind copying of GenAI-generated content without proper understanding, validation, explanation, and justification will result in mark deductions.
+
+IMPORTANT NOTE:
+
+Submission of the complete Assignment 1 as a SINGLE ZIP ATTACHMENT, containing ALL mandatory deliverables, supporting documents, screenshots, execution evidence, evaluation results, and necessary proofs, is STRICTLY COMPULSORY.
+
+INCOMPLETE SUBMISSIONS, INDIVIDUALLY UPLOADED FILES, OR SUBMISSIONS WITHOUT SUFFICIENT EXECUTION EVIDENCE WILL NOT BE CONSIDERED FOR EVALUATION.

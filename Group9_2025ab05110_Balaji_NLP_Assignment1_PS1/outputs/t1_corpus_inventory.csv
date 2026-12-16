@@ -1,0 +1,11 @@
+doc_id,code,title,version,date,authority,status,supersedes,sections,words
+D01,NIT-WILP-REG-001,Academic Regulations Handbook - WILP Postgraduate Programmes,3.0,2023-07-01,official,in_force,,8,498
+D02,NIT-WILP-EXM-002,Examination and Evaluation Policy,2.1,2024-01-15,official,in_force,,6,300
+D03,NIT-WILP-ATT-003,Attendance and Engagement Policy,1.0,2022-08-01,official,superseded,,4,133
+D04,NIT-WILP-ATT-004,Attendance and Engagement Policy,2.0,2024-08-01,official,in_force,D03,4,157
+D05,NIT-WILP-FEE-005,"Fee and Refund Policy, Academic Year 2024-25",1.0,2024-06-01,official,in_force,,5,276
+D06,NIT-WILP-AIP-006,Academic Integrity and Plagiarism Policy,1.2,2023-11-10,official,in_force,,4,187
+D07,NIT-WILP-DIS-007,Dissertation Guidelines for M.Tech WILP Programmes,2.0,2024-02-01,official,in_force,,4,177
+D08,NIT-WILP-GRV-008,Student Grievance and Re-evaluation Procedure,1.1,2023-05-20,official,in_force,,3,151
+D09,NIT-WILP-FAQ-009,Student Portal Frequently Asked Questions (unofficial compilation),2024.10,2024-10-05,informal,informational_only,,4,124
+D10,NIT-WILP-CIR-010,"Circular on Merit Scholarships and Need-based Fee Waivers, 2024-25",1.0,2024-09-12,official,in_force,,4,195
