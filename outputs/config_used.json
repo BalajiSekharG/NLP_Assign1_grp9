@@ -18,7 +18,7 @@
     "seed": 42
   },
   "environment": {
-    "host": "ip-10-3-16-149.ap-south-1.compute.internal",
+    "host": "ip-10-3-22-121.ap-south-1.compute.internal",
     "user": "s2025ab05110",
     "platform": "Linux-5.14.0-570.55.1.el9_6.x86_64-x86_64-with-glibc2.34",
     "python": "3.13.9",
@@ -30,6 +30,6 @@
     "faiss": "1.16.1",
     "pandas": "3.1.2",
     "numpy": "2.5.5",
-    "run_started": "2026-12-16T21:44:29"
+    "run_started": "2026-12-17T18:12:53"
   }
 }

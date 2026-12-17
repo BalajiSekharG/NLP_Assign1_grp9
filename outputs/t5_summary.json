@@ -31,9 +31,9 @@
    "Agentic Verified": 0.0
   },
   "median_latency_s": {
-   "Direct LLM": 2.34,
-   "RAG": 4.62,
-   "Agentic Verified": 19.54
+   "Direct LLM": 2.3,
+   "RAG": 4.36,
+   "Agentic Verified": 18.98
   },
   "avg_tool_calls": {
    "Direct LLM": 0.0,
@@ -84,10 +84,10 @@
    "dense-only retrieval": 0.25
   },
   "median_latency_s": {
-   "Agentic Verified (full)": 19.54,
-   "- verifier (Task 3 agent)": 9.41,
-   "- planner": 18.02,
-   "dense-only retrieval": 14.3
+   "Agentic Verified (full)": 18.98,
+   "- verifier (Task 3 agent)": 8.72,
+   "- planner": 17.3,
+   "dense-only retrieval": 13.36
   },
   "avg_tool_calls": {
    "Agentic Verified (full)": 5.6,
@@ -107,5 +107,5 @@
   "Agentic": 0.625
  },
  "total_llm_calls": 329,
- "run_finished": "2026-12-16T22:11:10"
+ "run_finished": "2026-12-17T18:37:09"
 }

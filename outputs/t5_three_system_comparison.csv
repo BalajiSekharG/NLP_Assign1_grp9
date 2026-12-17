@@ -1,4 +1,4 @@
 system,correctness,exact_correct_rate,grounding (sup/assessed),appropriate_abstain_clarify,false_refusal,multi_hop_success,median_latency_s,avg_tool_calls,avg_llm_calls
-Direct LLM,0.15,0.1,2/21 = 0.10,0.125,0.0,0.0,2.34,0.0,1.0
-RAG,0.525,0.4,8/20 = 0.40,0.375,0.0,0.25,4.62,2.0,1.0
-Agentic Verified,0.425,0.35,5/5 = 1.00,0.875,0.667,0.0,19.54,5.6,4.45
+Direct LLM,0.15,0.1,2/21 = 0.10,0.125,0.0,0.0,2.3,0.0,1.0
+RAG,0.525,0.4,8/20 = 0.40,0.375,0.0,0.25,4.36,2.0,1.0
+Agentic Verified,0.425,0.35,5/5 = 1.00,0.875,0.667,0.0,18.98,5.6,4.45

@@ -1,5 +1,5 @@
 system,correctness,exact_correct_rate,grounding (sup/assessed),appropriate_abstain_clarify,false_refusal,multi_hop_success,median_latency_s,avg_tool_calls,avg_llm_calls
-Agentic Verified (full),0.425,0.35,5/5 = 1.00,0.875,0.667,0.0,19.54,5.6,4.45
-- verifier (Task 3 agent),0.475,0.35,2/14 = 0.14,0.75,0.167,0.0,9.41,4.1,3.5
-- planner,0.275,0.2,9/10 = 0.90,0.375,0.583,0.25,18.02,5.3,3.15
-dense-only retrieval,0.7,0.6,8/8 = 1.00,1.0,0.333,0.25,14.3,3.35,4.15
+Agentic Verified (full),0.425,0.35,5/5 = 1.00,0.875,0.667,0.0,18.98,5.6,4.45
+- verifier (Task 3 agent),0.475,0.35,2/14 = 0.14,0.75,0.167,0.0,8.72,4.1,3.5
+- planner,0.275,0.2,9/10 = 0.90,0.375,0.583,0.25,17.3,5.3,3.15
+dense-only retrieval,0.7,0.6,8/8 = 1.00,1.0,0.333,0.25,13.36,3.35,4.15
